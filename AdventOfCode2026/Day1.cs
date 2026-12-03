@@ -1,8 +1,6 @@
-using System;
-
 namespace AdventOfCode2026;
 
-public static class Day1
+internal static class Day1
 {
     public static async Task ExecuteAsync(bool most = true)
     {
