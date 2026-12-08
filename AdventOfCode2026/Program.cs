@@ -8,5 +8,7 @@
 // await Day3.Execute2Async();
 // await Day4.Execute1Async();
 // await Day4.Execute2Async();
-await Day5.Execute1Async();
-await Day5.Execute2Async();
+// await Day5.Execute1Async();
+// await Day5.Execute2Async();
+await Day6.Execute1Async();
+await Day6.Execute2Async();
